@@ -17,7 +17,7 @@ Player will have different projectiles for different enemies, and should have bu
 
 Enemies will drop powerups or health recovery items, and health will be displayed in the UI for them to look out for.
 
-### Development Plan
+### Development Plan (order priority top-down)
 - ~Create a block-out model for play-testing the UI without proper assets made.~
 - ~Implement player movement.~
 - ~Implement 2.5D rendering system.~
