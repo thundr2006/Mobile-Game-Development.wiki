@@ -18,11 +18,14 @@ Player will have different projectiles for different enemies, and should have bu
 Enemies will drop powerups or health recovery items, and health will be displayed in the UI for them to look out for.
 
 ### Development Plan
-- Create a block-out model for play-testing the UI without proper assets made.
-- Implement player movement.
-- Implement 2.5D rendering system.
+- ~Create a block-out model for play-testing the UI without proper assets made.~
+- ~Implement player movement.~
+- ~Implement 2.5D rendering system.~
 - Implement Menu.
 - Implement base level classes and scenes.
 - Implement player attacks.
 - Implement level loading.
 - Implement different AI behaviours.
+
+### Initial Design Plan
+![Picture of notebook with design plan](https://github.com/thundr2006/Mobile-Game-Development/blob/main/Wiki/init_design_plan01.jpg)
