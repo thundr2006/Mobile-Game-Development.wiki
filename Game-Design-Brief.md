@@ -11,15 +11,11 @@ The game is an arcade-style space shooter, so this game will be casual players w
 This game will be built for iOS, and so considerations regarding the UI will be necessary as iOS phones can tend to vary a lot in screens. The orientation will be designed for landscape as the plan is to have a joystick for movement and buttons to attack.
 
 ### Core Gameplay Loop
-(Joystick to move spaceship to aim at enemies.)
+Joystick to move the spaceship around to aim at enemies and evade attacks. Auto-locking on to enemies in range in front of the player aswell.
 
-(Auto-lock on to enemies in range.)
+Player will have different projectiles for different enemies, and should have buttons for shooting, swapping and pausing.
 
-(Different projectiles for different situations.)
-
-(Shoot, swap and pause buttons.)
-
-(Powerups and health to look out for.)
+Enemies will drop powerups or health recovery items, and health will be displayed in the UI for them to look out for.
 
 ### Development Plan
 - Create a block-out model for play-testing the UI without proper assets made.
